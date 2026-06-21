@@ -1,0 +1,13 @@
+# Compiled Icarus Verilog binaries
+simulation/alu_sim
+simulation/power_sim
+*.out
+*.vvp
+
+# Waveform dump files
+*.vcd
+waveforms/*.vcd
+
+# OS generated files
+.DS_Store
+Thumbs.db
